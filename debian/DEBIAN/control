@@ -1,0 +1,14 @@
+Package: cursor-free-vip
+Version: 1.11.03
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.6), python3-pip
+Maintainer: yeongpin <yeongpin@github.com>
+Description: Cursor Pro Version Activator
+ A tool to activate and manage Cursor Pro features.
+ This package provides functionality to:
+ - Reset Machine ID
+ - Bypass Token Limit
+ - Register with Custom Email
+ - Manage Cursor Settings

@@ -1,0 +1,14 @@
+#!/bin/bash
+set -e
+
+# Create virtual environment and install dependencies
+if [ ! -d "/usr/share/cursor-free-vip/venv" ]; then
+    python3 -m venv /usr/share/cursor-free-vip/venv
+    /usr/share/cursor-free-vip/venv/bin/pip install -r /usr/share/cursor-free-vip/requirements.txt
+fi
+
+# Set permissions
+chmod +x /usr/local/bin/cursor-free-vip
+chmod +x /usr/share/cursor-free-vip/main.py
+
+exit 0

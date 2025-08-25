@@ -1,0 +1,4 @@
+#!/bin/bash
+
+# Launch cursor-free-vip using its virtual environment
+/usr/share/cursor-free-vip/venv/bin/python /usr/share/cursor-free-vip/main.py "$@"
